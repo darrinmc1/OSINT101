@@ -13,10 +13,10 @@ export type LessonSpotlight = {
 
 /** Manual spotlight — bump when merging a new Consensus/backlog lesson. */
 export const lessonSpotlight: LessonSpotlight = {
-  latestModuleId: "exiftool-file-metadata",
-  latestTitle: "ExifTool: Read the tags on a file you already have, then decide what to strip",
-  latestHref: "/modules/exiftool-file-metadata",
-  nextTitle: "Metagoofil (not written yet)",
+  latestModuleId: "metagoofil-public-documents",
+  latestTitle: "Metagoofil: Search a domain you operate for public documents, then hand the files to ExifTool",
+  latestHref: "/modules/metagoofil-public-documents",
+  nextTitle: "gau / waybackurls (not written yet)",
   nextBlurb:
-    "Public document search, and the metadata those documents carry, is next in the writing queue. The Australian Privacy Principles notes for publishing documents stay in that lesson. There is no Metagoofil lesson on this site yet.",
+    "Historical URLs from the Wayback Machine and Common Crawl are next in the writing queue. That lesson stays on addresses a public crawl already stored, and it stays off vulnerability scanning. There is no gau or waybackurls lesson on this site yet.",
 }
