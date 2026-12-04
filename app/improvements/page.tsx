@@ -5,8 +5,8 @@ import { EmailCapture } from "@/components/email-capture"
 import { pageMeta } from "@/lib/page-meta"
 
 export const metadata: Metadata = pageMeta({
-  title: "Coming soon",
-  description: "Coming soon. Join the list.",
+  title: "Keep me informed",
+  description: "Leave your email and we will let you know when OSINT 101 launches.",
   path: "/improvements",
 })
 

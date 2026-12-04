@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import ResourceDetailPage from "@/components/ResourceDetailPage"
 import { AccountGate } from "@/components/account-gate"
 import { resourceLibrary } from "@/data/siteContent"
-import { resourceTier } from "@/lib/offer"
+import { resourceTier, WRITTEN_LESSONS_OPEN } from "@/lib/offer"
 import { pageMeta } from "@/lib/page-meta"
 import { decideAccess, getViewer, recordUsage } from "@/lib/viewer"
 
@@ -30,7 +30,8 @@ export default async function ResourceDetailRoutePage({ params }: { params: Para
   const required = resourceTier(resource.id)
   const viewer = await getViewer()
   const decision = decideAccess(viewer, required)
-  if (decision.status !== "allowed") {
+  // Written lessons are open to everyone while checkout is not live.
+  if (!WRITTEN_LESSONS_OPEN && decision.status !== "allowed") {
     return <AccountGate decision={decision} title={resource.title} required={required} />
   }
 

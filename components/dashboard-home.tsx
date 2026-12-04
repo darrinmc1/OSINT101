@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { listPublicModules } from "@/data/modules"
 import { BookOpen, ChevronRight } from "lucide-react"
+import { timingLabel } from "@/lib/read-time"
 
 export default function DashboardHome() {
   const starters = listPublicModules().tracks.slice(0, 4)
@@ -46,7 +47,7 @@ export default function DashboardHome() {
                     {lesson.title}
                   </p>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    {lesson.level} · {lesson.estimatedTime}
+                    {lesson.level} · {timingLabel(lesson)}
                   </p>
                 </div>
               </Link>

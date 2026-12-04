@@ -63,7 +63,7 @@ interface EmailCaptureProps {
   subheading?: string
   source?: string
   showName?: boolean
-  /** Plain "Coming soon — join the list" block. No jokes, badges, or plan language. */
+  /** Plain "keep me informed" block. No jokes, badges, or plan language. */
   neutral?: boolean
 }
 
@@ -124,8 +124,8 @@ export function EmailCapture({
   if (neutral) {
     return (
       <section className="mx-auto max-w-md px-4 py-20 text-center">
-        <h1 className="text-3xl font-semibold tracking-tight text-white">Coming soon</h1>
-        <p className="mt-3 text-slate-400">Join the list.</p>
+        <h1 className="text-3xl font-semibold tracking-tight text-white">Keep me informed</h1>
+        <p className="mt-3 text-slate-400">Leave your email and we will let you know when OSINT 101 launches.</p>
         {status === "success" ? (
           <p className="mt-8 text-white">You&apos;re on the list.</p>
         ) : (

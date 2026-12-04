@@ -143,9 +143,6 @@ export function WaitlistPopup() {
                             >
                                 {loading ? "Joining..." : "Join the list"}
                             </button>
-                            <p style={{ color: "rgba(255,255,255,0.3)", fontSize: "12px", textAlign: "center" }}>
-                                No spam. Unsubscribe anytime.
-                            </p>
                         </form>
                     </>
                 ) : (

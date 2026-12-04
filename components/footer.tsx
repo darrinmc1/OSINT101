@@ -69,16 +69,6 @@ export function Footer() {
                   Worksheets
                 </Link>
               </li>
-              <li>
-                <a
-                  href={siteConfig.contact.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm text-slate-400 hover:text-cyan-400 transition-colors"
-                >
-                  GitHub
-                </a>
-              </li>
             </ul>
           </div>
 

@@ -343,28 +343,32 @@ Just because data is visible does not mean collecting, storing, or redistributin
 
 export const sitePages = {
   community: {
-    title: 'Community Comms',
-    eyebrow: 'Analyst Lounge',
-    description: 'A place for practitioners to swap notes, ask questions, and gently bully bad tradecraft with evidence.',
+    title: 'Community',
+    eyebrow: 'No forum here',
+    description: 'OSINT 101 has no forum, comment section, or member chat. Here is where questions, corrections, and ideas go instead.',
     body: `
-## Community without the nonsense
+## There is no community area. Here is what there is instead.
 
-This section is for practical discussion, case debriefs, workflow questions, and tool recommendations from people who have at least once stared at a DNS record like it personally offended them.
+This site does not run a forum, a chat server, or a comment section, and there is no member lounge behind a login. If you were hoping to meet a room full of analysts here, the room does not exist. It would be dishonest to leave the door open and pretend someone is inside.
 
-### What belongs here
+### What you can actually do
 
-- Research workflows that actually worked.
-- Questions with enough context to answer.
-- Tool comparisons grounded in use cases, not brand loyalty.
-- Lessons learned from investigations that became weirder than expected.
+- **Send a question or a correction.** Use the [contact page](/contact). Corrections to a lesson are the most useful email we get.
+- **Ask for a lesson.** The [requests page](/requests) is where topic ideas go. Asking does not promise a date.
+- **Offer something.** The [contribute page](/contribute) says what is useful and what is not.
+- **Read how public communities work as sources.** The lesson on [public communities as sources](/modules/community) covers forums and threads as evidence, and when they are not.
 
-### What does not belong here
+### Why no forum
 
-- Illegal requests.
-- Hero fantasies.
-- "Can someone do the whole investigation for me by lunch?"
+A forum needs moderation every day, and a badly moderated forum about finding information on people is a bad idea. Public communities elsewhere already do this, with their own rules. This site sticks to lessons, guides, and worksheets.
 
-The goal is a professional community with humor, not a circus with better Wi-Fi.
+### What does not belong in a message to us
+
+- Requests to investigate a specific private person.
+- Anything illegal.
+- "Can you do the whole investigation by lunch?"
+
+Everything else is welcome.
     `,
   },
   privacy: {

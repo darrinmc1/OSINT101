@@ -16,7 +16,7 @@ export const lessonSpotlight: LessonSpotlight = {
   latestModuleId: "metagoofil-public-documents",
   latestTitle: "Metagoofil: Search a domain you operate for public documents, then hand the files to ExifTool",
   latestHref: "/modules/metagoofil-public-documents",
-  nextTitle: "gau / waybackurls (not written yet)",
+  nextTitle: "gau / waybackurls",
   nextBlurb:
     "Historical URLs from the Wayback Machine and Common Crawl are next in the writing queue. That lesson stays on addresses a public crawl already stored, and it stays off vulnerability scanning. There is no gau or waybackurls lesson on this site yet.",
 }

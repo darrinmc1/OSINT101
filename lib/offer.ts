@@ -9,6 +9,17 @@ import { priceMap } from "@/lib/pricing"
  * and the Investigation Plan Template.
  */
 
+/**
+ * The written lessons and on-page guides are readable by anyone, signed in
+ * or not, while checkout is not live. The homepage, About, Privacy and
+ * llms.txt all say lessons are readable without an account.
+ *
+ * Only the paid download packs (PDF_OFFERS) and the sign-in Case File
+ * Planner stay gated. When paid lesson access is built, turn this off and
+ * the module and resource pages go back through decideAccess().
+ */
+export const WRITTEN_LESSONS_OPEN = true
+
 export const FREE_MODULE_IDS = ["osint-fundamentals"] as const
 
 export const FIELD_COLLECTION_MODULE_IDS = [
@@ -49,12 +60,14 @@ export const PDF_OFFERS: PdfOffer[] = [
 ]
 
 export function moduleTier(moduleId: string): AccessNeed {
+  if (WRITTEN_LESSONS_OPEN) return "free"
   if ((FREE_MODULE_IDS as readonly string[]).includes(moduleId)) return "free"
   if ((FIELD_COLLECTION_MODULE_IDS as readonly string[]).includes(moduleId)) return "field_collection"
   return "base"
 }
 
 export function resourceTier(resourceId: string): AccessNeed {
+  if (WRITTEN_LESSONS_OPEN) return "free"
   if ((FIELD_COLLECTION_RESOURCE_IDS as readonly string[]).includes(resourceId)) return "field_collection"
   return "base"
 }
