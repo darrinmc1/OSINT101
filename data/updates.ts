@@ -15,6 +15,24 @@ export interface SiteUpdate {
 
 export const ALL_UPDATES: SiteUpdate[] = [
   {
+    id: "metagoofil-lesson-2026-11-30",
+    title: "Metagoofil: public documents on a domain you operate",
+    description:
+      "Find the documents your own site already publishes, then hand them to ExifTool and see what the metadata gives away. Your domain only.",
+    date: "2026-11-30",
+    kind: "new",
+    href: "/modules/metagoofil-public-documents",
+  },
+  {
+    id: "exiftool-lesson-2026-11-23",
+    title: "ExifTool: read and strip metadata on files you hold",
+    description:
+      "What a photo or document says about itself, when to keep it, and how to remove it before you publish.",
+    date: "2026-11-23",
+    kind: "new",
+    href: "/modules/exiftool-file-metadata",
+  },
+  {
     id: "defensive-cyber-lessons-2026-10-27",
     title: "Five defensive OSINT lessons",
     description:

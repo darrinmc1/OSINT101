@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "tsx --test tests/accounts-usage.test.ts"
+    "test": "tsx --test tests/accounts-usage.test.ts tests/lessons.test.ts && node --test tests/email-unsubscribe.test.mjs"
   },
   "dependencies": {
     "@clerk/nextjs": "^6.39.3",

@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { ArrowRight, BookOpen, Clock } from "lucide-react"
 import type { LearningModule } from "@/data/modules"
+import { timingLabel } from "@/lib/read-time"
 
 const levelAccent: Record<string, string> = {
   Beginner: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20",
@@ -38,7 +39,7 @@ export function ModuleCardGrid({ modules }: { modules: LearningModule[] }) {
           <div className="flex items-center gap-4 text-xs text-slate-500 pt-4 border-t border-white/5">
             <div className="flex items-center gap-1">
               <Clock className="h-3.5 w-3.5" />
-              {mod.estimatedTime}
+              {timingLabel(mod)}
             </div>
             <div className="ml-auto flex items-center gap-1 text-indigo-300 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
               Open module <ArrowRight className="h-3.5 w-3.5" />

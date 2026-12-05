@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import LearningModule from "@/components/LearningModule"
 import { AccountGate } from "@/components/account-gate"
 import { learningModules } from "@/data/modules"
-import { moduleTier } from "@/lib/offer"
+import { moduleTier, WRITTEN_LESSONS_OPEN } from "@/lib/offer"
 import { pageMeta } from "@/lib/page-meta"
 import { decideAccess, getViewer, recordUsage } from "@/lib/viewer"
 
@@ -30,7 +30,8 @@ export default async function ModuleDetailPage({ params }: { params: Params }) {
   const required = moduleTier(mod.id)
   const viewer = await getViewer()
   const decision = decideAccess(viewer, required)
-  if (decision.status !== "allowed") {
+  // Written lessons are open to everyone while checkout is not live.
+  if (!WRITTEN_LESSONS_OPEN && decision.status !== "allowed") {
     return <AccountGate decision={decision} title={mod.title} required={required} />
   }
 

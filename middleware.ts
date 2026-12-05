@@ -50,6 +50,7 @@ const isPublicRoute = createRouteMatcher([
   "/privacy",
   "/terms",
   "/refunds",
+  "/unsubscribe(.*)",
   "/community",
   "/contribute",
   "/requests",

@@ -8,6 +8,7 @@
 // ancillary lessons. Count Object.keys(learningModules) rather than hard-coding a total.
 
 import { defensiveCyberLessons } from "./defensive-lessons"
+import { ancillaryLessons } from "./ancillary-lessons"
 
 export interface ModuleSection {
   title: string
@@ -27,48 +28,7 @@ export interface LearningModule {
 
 export const learningModules: Record<string, LearningModule> =
 {
-  "pricing": {
-    "id": "pricing",
-    "title": "Foundations curriculum",
-    "description": "What the free beginner track actually covers, and the two things it will not do for you.",
-    "level": "Beginner",
-    "estimatedTime": "15 min",
-    "sections": [
-      {
-        "title": "Foundations curriculum",
-        "duration": "15 min",
-        "content": "## Foundations, not a pile of links\n\nA foundations track is the part you read before you start collecting other people's public lives. On this site that means a question, lawful sources, a way to search, a way to judge what you found, and a stop condition. It does not mean a badge, and it does not mean the site will go and fetch the records.\n\n### What the beginner lessons actually cover\n\n*   **The question.** If you cannot say it in one sentence a stranger would understand, you are browsing.\n*   **Public sources.** Pages, filings, and records a member of the public can view without a stolen login.\n*   **Search.** Operators and a written query, not \"I typed the vibe into Google.\"\n*   **Verification.** Who published it, when, and whether anyone independent agreed.\n*   **Notes.** Timestamp, URL, and why you opened the page. Memory is not a source.\n*   **The stop.** A time budget or a sentence that says \"enough for this question.\"\n\nThe long version of that list is OSINT Fundamentals and OSINT Methodology. Email, domain, and company tracks come after you can write the question down.\n\n### What this curriculum will not do\n\nIt will not run the collection for you. The Case File Planner writes a cited plan. You still open the pages.\n\nIt will not turn a private person into a practice target. Use a company, a published story, or an account you own.\n\n### A short test\n\nIf your notes say \"checked socials,\" you checked nothing. Name the platform and the date, or admit you skimmed.\n\n> **Rule of thumb:** foundations are a height restriction. If the conclusion needs a tool you have not learned and a legal theory you have not written down, you are still on the ground floor. Say so.\n\n### Exercise\n\nWrite one investigation question and a stop condition under it. List three public sources you would actually open. If one of them requires a lie or a login you do not have, cross it out."
-      }
-    ]
-  },
-  "community": {
-    "id": "community",
-    "title": "Public communities as sources",
-    "description": "Forums, groups, and comment threads are sources. They are also where a rumour gets a standing ovation.",
-    "level": "Intermediate",
-    "estimatedTime": "15 min",
-    "sections": [
-      {
-        "title": "Public communities as sources",
-        "duration": "15 min",
-        "content": "## The room is a source. The regulars are not a jury.\n\nThis site does not host a forum. Other people do, in public, and they talk. A group, a subreddit, a comment thread, or a professional post can answer a collection question. It can also repeat one person's guess until it looks like a fact.\n\n### What you may use\n\n*   Posts and comments that are public without you logging into someone else's account.\n*   The author's name as shown, the date, and the URL.\n*   A second source, from somewhere else, before you treat the thread as established.\n\n### What you do not do\n\n*   Join under a pretext, or message members to \"just confirm.\"\n*   Scrape a member list that sits behind a login.\n*   Quote a statistic from the thread unless the thread itself cites a source you can open.\n\nA pub is useful because people talk. They also talk rubbish, and the person who has been there longest often repeats it with the most confidence. Length of membership is not corroboration.\n\n### How to read one thread\n\n1. Write the question the thread is supposed to answer.\n2. Note who spoke, when, and whether they claim to have seen the thing.\n3. Mark anything that is only \"someone said.\"\n4. Look for one independent source outside the thread.\n5. If you cannot find it, the thread stays a lead.\n\n> **Rule of thumb:** three people repeating the same sentence are one source wearing three usernames. Check before you brief it.\n\n### Exercise\n\nPick one public thread on a company or a published event. Write who said the claim, the date, and whether anyone outside that thread agreed. If the answer is no, label it a lead and stop."
-      }
-    ]
-  },
-  "resources": {
-    "id": "resources",
-    "title": "OSINT Resources",
-    "description": "What this site actually keeps on the shelf, and how to use an outside tool without adopting it.",
-    "level": "Beginner",
-    "estimatedTime": "15 min",
-    "sections": [
-      {
-        "title": "OSINT Resources",
-        "duration": "15 min",
-        "content": "## The shelf, not a souvenir shop\n\nA resource list that names forty tools and teaches none of them is a catalogue. This page is shorter on purpose.\n\n### On this site\n\n*   **Lessons.** The long tracks are the method. The tool briefings (Sherlock, Holehe, and the rest) are for accounts you own.\n*   **Guides.** The asset library is six on-page notes: checklist, operators, Kali reference, people-profiling workflow, tool categories, and the legal line. They are pages, not multi-megabyte downloads.\n*   **Worksheets.** The PDF templates are blank forms. Fill them in. They are not sample cases.\n\n### Outside, and stable enough to name\n\n*   A normal search engine, with the query written down.\n*   The Wayback Machine, when you need the page as it was.\n*   Have I Been Pwned, for an address you are allowed to check.\n*   A registrar or company register in the jurisdiction you named in the question.\n\nIf a tool is not in a lesson here, learn it from its own documentation and decide whether your question needs it. Installing it to \"have it\" is how the laptop fills up and the notes stay empty.\n\n> **Rule of thumb:** a new tool earns a place when it answers a question your current notes cannot. \"Everyone uses it\" is not that question.\n\n### Exercise\n\nOpen one guide in the asset library and one worksheet PDF. Write the question each one is for. If you cannot tell them apart, you have not read either."
-      }
-    ]
-  },
+  ...ancillaryLessons,
   'osint-fundamentals': {
     id: 'osint-fundamentals',
     title: 'OSINT Fundamentals',

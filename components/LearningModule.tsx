@@ -10,6 +10,7 @@ import { ScrollArea } from '@/components/ui/scroll-area'
 import { BookOpen, Download, CheckCircle, Clock, Users, MessageCircle, ArrowRight, FileText, Terminal, Search, Shield, Activity, Cpu, Radar, Lock, Globe } from 'lucide-react'
 import MarkdownContent from '@/components/MarkdownContent'
 import type { LearningModule as LearningModuleType } from '@/data/modules'
+import { timingLabel } from '@/lib/read-time'
 
 const moduleResourceMap: Record<string, string[]> = {
   'osint-fundamentals': ['osint-checklist', 'search-operators'],
@@ -136,7 +137,7 @@ const LearningModule = ({ module }: LearningModuleProps) => {
                 {module.level.toUpperCase()}
               </Badge>
               <p className="flex items-center text-xs text-intel-green/60 md:justify-end">
-                <Clock className="mr-1 h-3 w-3" /> EST_TIME: {module.estimatedTime.toUpperCase()}
+                <Clock className="mr-1 h-3 w-3" /> TIME: {timingLabel(module).toUpperCase()}
               </p>
               <p className="mt-1 flex items-center text-xs text-intel-green/60 md:justify-end">
                 <Activity className="mr-1 h-3 w-3" /> PHASES: {module.sections?.length || 0}
